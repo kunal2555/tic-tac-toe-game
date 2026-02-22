@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top:40px;
+}
+.board {
+    width: 300px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+
+}
+.cell {
+    width: 90px;
+    height: 90px;
+    font-size: 40px;
+    cursor: pointer;
+    border: 2px solid red;
+    background: white;
+}
+.status {
+    font-size: 20px;
+    margin: 10px;
+
+}
+#restart {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
